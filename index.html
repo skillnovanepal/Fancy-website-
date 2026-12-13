@@ -3,414 +3,312 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Skill 4 Nepal | Learn. Grow. Earn.</title>
-<meta name="description" content="Learn practical digital skills, explore courses and build your future with Skill 4 Nepal.">
-
+<title>SKILL 4 NEPAL | Build Your Future</title>
+<meta name="description" content="Learn practical skills, grow your confidence and build your future with SKILL 4 NEPAL.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg:#080d19;
-  --panel:#111a2b;
-  --blue:#3978ff;
-  --purple:#8055ff;
-  --white:#f7f9ff;
-  --muted:#a5afc3;
+:root{
+  --navy:#10152c;
+  --purple:#6745e8;
+  --purple2:#8b6cff;
+  --yellow:#f5cf55;
+  --light:#f7f7fb;
+  --text:#20243a;
+  --muted:#777b90;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  background:var(--bg);
-  color:var(--white);
-  font-family:Inter,Arial,sans-serif;
-  line-height:1.6;
-}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:white}
 a{text-decoration:none;color:inherit}
 button{font:inherit;cursor:pointer}
 .container{width:min(1160px,90%);margin:auto}
-header{
-  position:sticky;top:0;z-index:20;
-  background:#080d19ed;
-  backdrop-filter:blur(16px);
-  border-bottom:1px solid #ffffff12;
-}
-nav{
-  min-height:76px;display:flex;align-items:center;
-  justify-content:space-between;gap:20px;
-}
-.logo{font-size:23px;font-weight:900;letter-spacing:-1px}
-.logo span{color:#6390ff}
-.navlinks{display:flex;gap:25px;align-items:center;font-size:13px;color:#d1d8e8}
-.navlinks a:hover{color:#7098ff}
-.btn{
-  display:inline-block;padding:12px 22px;border-radius:8px;
-  background:linear-gradient(110deg,var(--blue),var(--purple));
-  color:white;font-weight:700;border:0;
-  box-shadow:0 8px 28px #456dff35;
-}
-.btn-outline{background:transparent;border:1px solid #7186b5}
-.menu{display:none;background:none;border:0;color:white;font-size:26px}
-.hero{
-  min-height:620px;display:flex;align-items:center;
-  position:relative;overflow:hidden;
-  background:
-  radial-gradient(ellipse at 80% 35%,#4835a64a,transparent 40%),
-  radial-gradient(ellipse at 15% 85%,#1454c333,transparent 42%),
-  linear-gradient(115deg,#080d19,#10182c 65%,#11102a);
-}
-.hero:after{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(90deg,#080d19 5%,transparent 100%);
-}
-.hero-content{position:relative;z-index:2;max-width:700px;padding:95px 0}
-.eyebrow{
-  color:#8eafff;text-transform:uppercase;letter-spacing:3px;
-  font-size:12px;font-weight:800;margin-bottom:20px;
-}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.08;letter-spacing:-3px}
-.gradient{
-  background:linear-gradient(90deg,#71a5ff,#a68aff);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero p{max-width:570px;color:#b4bfd2;margin:25px 0 30px;font-size:16px}
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-.hero-note{margin-top:35px;color:#a8b4c9;font-size:12px}
-.hero-orb{
-  position:absolute;width:390px;height:390px;border-radius:50%;
-  right:7%;top:18%;z-index:1;
-  background:radial-gradient(circle at 35% 30%,#9a9eff,#526bff 25%,#242c79 55%,#10162c 72%);
-  box-shadow:0 0 100px #6256ff55, inset -25px -30px 70px #070b1c;
-  opacity:.7;
-}
-section{padding:85px 0}
-.section-head{text-align:center;max-width:680px;margin:0 auto 45px}
-.kicker{color:#8baaff;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h2{font-size:clamp(30px,4vw,45px);line-height:1.2;margin:12px 0}
-.section-head p,.muted{color:var(--muted)}
-.features,.stats,.cards,.people,.toolkit,.testimonials{
-  display:grid;gap:18px;
-}
-.features{grid-template-columns:repeat(4,1fr)}
-.feature,.card,.person,.tool,.quote{
-  background:linear-gradient(145deg,#141f34,#0e1626);
-  border:1px solid #ffffff12;border-radius:15px;padding:25px;
-}
-.feature-icon{font-size:27px;margin-bottom:13px}
-h3{font-size:18px;margin-bottom:9px}
-.feature p,.card p,.tool p,.quote p{color:var(--muted);font-size:13px}
-.impact{background:#0d1423;border-block:1px solid #ffffff0c}
-.stats{grid-template-columns:repeat(4,1fr);text-align:center}
-.stat strong{font-size:35px;color:#85a9ff;display:block}
-.stat span{font-size:13px;color:var(--muted)}
-.cards{grid-template-columns:repeat(3,1fr)}
-.card{position:relative;transition:.25s}
-.card:hover,.feature:hover,.person:hover{transform:translateY(-5px);border-color:#668cff77}
-.card .level{font-size:11px;color:#9eb8ff;letter-spacing:1px;font-weight:800}
-.card h3{font-size:22px;margin:12px 0}
-.card ul{list-style:none;margin:18px 0;color:#c4ccda;font-size:13px}
-.card li{padding:6px 0}
-.card li:before{content:"✓";color:#83a8ff;margin-right:9px}
-.card .btn{display:block;text-align:center}
-.popular{border-color:#7865ff;box-shadow:0 0 35px #624bff20}
-.tag{position:absolute;right:15px;top:15px;color:#c7baff;font-size:10px}
-.advantage{background:#0d1423}
-.people{grid-template-columns:repeat(4,1fr)}
-.person{text-align:center}
-.avatar{
- width:68px;height:68px;border-radius:50%;margin:0 auto 14px;
- display:grid;place-items:center;font-size:25px;font-weight:800;
- background:linear-gradient(135deg,#365fbd,#754fba);
-}
-.person p{font-size:12px;color:var(--muted)}
-.toolkit{grid-template-columns:repeat(3,1fr)}
-.tool .symbol{font-size:32px;margin-bottom:12px}
-.tool a{display:inline-block;color:#8daeff;font-size:13px;margin-top:15px}
-.testimonials{grid-template-columns:repeat(3,1fr)}
-.quote{font-size:14px}
-.quote strong{display:block;margin-top:18px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.step{padding:20px;border-left:2px solid #648aff}
-.step b{color:#88aaff;font-size:24px}
-.faq{max-width:800px;margin:auto}
-details{padding:20px 5px;border-bottom:1px solid #ffffff1b}
-summary{cursor:pointer;font-weight:700}
-details p{color:var(--muted);padding-top:12px;font-size:14px}
-.cta{
- text-align:center;border-radius:22px;padding:65px 25px;
- background:radial-gradient(ellipse at top right,#6650d866,transparent 60%),linear-gradient(120deg,#142b54,#191735);
- border:1px solid #ffffff18;
-}
-.cta p{color:#c2cbe0;margin:15px auto 25px}
-footer{background:#070b14;padding:55px 0 22px;border-top:1px solid #ffffff15}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
-footer p,footer a{color:#a3adc0;font-size:13px}
-footer h3{margin-bottom:14px}
-footer a{display:block;margin:9px 0}
-.copyright{text-align:center;border-top:1px solid #ffffff15;margin-top:35px;padding-top:20px;color:#8994a8;font-size:12px}
-
+nav{height:82px;display:flex;align-items:center;background:white;position:sticky;top:0;z-index:20;box-shadow:0 3px 25px #14152b0b}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Outfit,sans-serif;font-size:25px;font-weight:800;letter-spacing:-1px;color:var(--navy)}
+.logo span{color:var(--purple)}
+.nav-links{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--purple)}
+.nav-btn,.primary-btn{background:var(--purple);color:white;padding:14px 23px;border-radius:9px;font-weight:700;display:inline-block;transition:.25s}
+.nav-btn:hover,.primary-btn:hover{background:var(--navy);transform:translateY(-2px)}
+.menu-btn{display:none;background:none;border:0;font-size:27px;color:var(--navy)}
+.hero{background:var(--navy);color:white;position:relative;overflow:hidden;padding:85px 0 95px}
+.hero:before{content:"";position:absolute;width:550px;height:550px;border-radius:50%;background:#6745e8;filter:blur(150px);opacity:.32;right:-100px;top:-160px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;position:relative;z-index:1}
+.eyebrow{color:var(--yellow);font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font-family:Outfit,sans-serif;font-size:clamp(42px,5.5vw,70px);line-height:1.08;letter-spacing:-2px;margin-bottom:22px}
+.hero h1 span{color:var(--yellow)}
+.hero p{color:#c4c6d5;line-height:1.8;font-size:16px;max-width:500px;margin-bottom:32px}
+.hero-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.hero .primary-btn{background:var(--yellow);color:var(--navy)}
+.secondary-btn{border:1px solid #ffffff55;padding:13px 22px;border-radius:9px;font-weight:700}
+.secondary-btn:hover{background:#ffffff15}
+.hero-image{position:relative}
+.hero-image img{width:100%;height:470px;object-fit:cover;border-radius:18px;display:block}
+.image-tag{position:absolute;bottom:22px;left:-25px;background:white;color:var(--navy);padding:17px 21px;border-radius:12px;box-shadow:0 12px 35px #0003;font-weight:800}
+.image-tag small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+.section{padding:90px 0}
+.section-head{text-align:center;max-width:650px;margin:0 auto 48px}
+.kicker{color:var(--purple);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:13px}
+.section-head h2{font-family:Outfit,sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.16;color:var(--navy);margin-bottom:14px}
+.section-head p{color:var(--muted);line-height:1.8}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{padding:28px 23px;border:1px solid #eeeef4;border-radius:13px;transition:.25s}
+.feature:hover{transform:translateY(-6px);box-shadow:0 15px 35px #17152b10;border-color:#ded5ff}
+.feature-icon{width:49px;height:49px;border-radius:12px;background:#f0ecff;color:var(--purple);display:grid;place-items:center;font-size:23px;margin-bottom:20px}
+.feature h3{font-family:Outfit,sans-serif;font-size:18px;margin-bottom:10px;color:var(--navy)}
+.feature p{font-size:13px;color:var(--muted);line-height:1.7}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-image img{width:100%;height:430px;object-fit:cover;border-radius:16px}
+.about-copy h2{font:700 clamp(30px,4vw,43px)/1.15 Outfit;color:var(--navy);margin-bottom:20px}
+.about-copy p{color:var(--muted);line-height:1.85;margin-bottom:20px}
+.check-list{list-style:none;display:grid;gap:13px;margin:25px 0 30px}
+.check-list li{font-weight:600;font-size:14px}
+.check-list li:before{content:"✓";color:var(--purple);font-weight:900;margin-right:12px}
+.programs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.program{border:1px solid #eeeef4;border-radius:15px;overflow:hidden;background:white;transition:.25s}
+.program:hover{transform:translateY(-7px);box-shadow:0 18px 40px #17152b12}
+.program img{width:100%;height:210px;object-fit:cover;display:block}
+.program-content{padding:24px}
+.program-label{font-size:11px;color:var(--purple);font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.program h3{font:700 22px Outfit;color:var(--navy);margin:10px 0}
+.program p{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.program a{font-size:13px;color:var(--purple);font-weight:800}
+.path{background:var(--navy);color:white}
+.path .section-head h2{color:white}
+.path .section-head p{color:#b9bdce}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{padding:25px 22px;border:1px solid #ffffff22;border-radius:13px;background:#ffffff08}
+.step-number{font:800 34px Outfit;color:var(--yellow);margin-bottom:20px}
+.step h3{font:700 19px Outfit;margin-bottom:10px}
+.step p{font-size:13px;color:#b9bdce;line-height:1.7}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.team-card{background:var(--light);border-radius:14px;overflow:hidden;text-align:center;padding-bottom:25px}
+.team-card img{width:100%;height:260px;object-fit:cover;display:block}
+.team-card h3{font:700 20px Outfit;color:var(--navy);margin:20px 0 5px}
+.team-card p{font-size:13px;color:var(--muted)}
+.team-placeholder{height:260px;display:grid;place-items:center;background:#e9e4ff;color:var(--purple);font-size:54px}
+.cta{padding:75px 0;background:#f0ecff}
+.cta-inner{background:var(--purple);border-radius:18px;padding:55px;text-align:center;color:white;position:relative;overflow:hidden}
+.cta-inner h2{font:700 clamp(28px,4vw,42px) Outfit;margin-bottom:14px}
+.cta-inner p{color:#e5ddff;max-width:570px;margin:0 auto 25px;line-height:1.7}
+.cta-inner .primary-btn{background:var(--yellow);color:var(--navy)}
+.faq-list{max-width:800px;margin:auto}
+details{border-bottom:1px solid #e9e9f0;padding:21px 5px}
+summary{font-weight:700;cursor:pointer;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary:after{content:"+";color:var(--purple);font-size:22px}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);font-size:14px;line-height:1.8;padding-top:15px}
+footer{background:#0c1023;color:white;padding:60px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;margin-bottom:45px}
+footer .logo{color:white}
+footer p{color:#aeb2c4;font-size:13px;line-height:1.8;margin-top:16px;max-width:340px}
+footer h4{font:700 17px Outfit;margin-bottom:18px}
+.footer-links{display:grid;gap:12px;color:#aeb2c4;font-size:13px}
+.footer-links a:hover{color:var(--yellow)}
+.copyright{border-top:1px solid #ffffff1c;padding-top:22px;color:#858ba2;font-size:12px;text-align:center}
 @media(max-width:850px){
- .navlinks{
-  display:none;position:absolute;top:76px;left:0;right:0;
-  background:#0c1424;padding:25px;flex-direction:column;
-  align-items:flex-start;border-bottom:1px solid #ffffff22;
- }
- .navlinks.open{display:flex}
- .menu{display:block}
- .nav-cta{display:none}
- .hero{min-height:580px}
- .hero-orb{right:-160px;opacity:.35}
- .features,.people{grid-template-columns:repeat(2,1fr)}
- .cards{grid-template-columns:repeat(2,1fr)}
- .stats{grid-template-columns:repeat(2,1fr);gap:30px}
- .toolkit,.testimonials{grid-template-columns:1fr}
+ .nav-links{display:none;position:absolute;top:82px;left:0;width:100%;background:white;padding:25px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 15px 20px #0001}
+ .nav-links.show{display:flex}
+ .menu-btn{display:block}
+ .nav-btn{display:none}
+ .hero-grid,.about-grid{grid-template-columns:1fr}
+ .hero{padding:65px 0}
+ .hero-image img{height:360px}
+ .image-tag{left:12px}
+ .features{grid-template-columns:repeat(2,1fr)}
+ .programs{grid-template-columns:repeat(2,1fr)}
  .steps{grid-template-columns:repeat(2,1fr)}
+ .team-grid{grid-template-columns:repeat(2,1fr)}
+ .about-grid{gap:35px}
 }
-@media(max-width:520px){
- section{padding:65px 0}
- .hero-content{padding:80px 0}
- h1{letter-spacing:-2px}
- .features,.people,.cards{grid-template-columns:1fr}
- .footer-grid{grid-template-columns:1fr}
- .hero-orb{width:280px;height:280px}
+@media(max-width:560px){
+ .section{padding:65px 0}
+ .hero h1{font-size:43px}
+ .hero-image img{height:290px}
+ .features,.programs,.steps,.team-grid{grid-template-columns:1fr}
+ .feature{padding:23px}
+ .program img{height:220px}
+ .about-image img{height:300px}
+ .cta-inner{padding:38px 22px}
+ .footer-grid{grid-template-columns:1fr;gap:30px}
 }
 </style>
 </head>
-
 <body>
 
-<header>
- <div class="container">
-  <nav>
-   <a href="#" class="logo">SKILL <span>4</span> NEPAL</a>
-   <button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')" aria-label="Open menu">☰</button>
-   <div class="navlinks">
-    <a href="#home">Home</a>
-    <a href="#packages">Packages</a>
-    <a href="#courses">Courses</a>
-    <a href="#team">Our Team</a>
-    <a href="#toolkit">Career Toolkit</a>
-    <a href="#faq">FAQ</a>
+<nav>
+ <div class="container nav-inner">
+  <a class="logo" href="#">SKILL <span>4</span> NEPAL</a>
+  <div class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#programs">Programs</a>
+   <a href="#learning">Learning Path</a>
+   <a href="#team">Our Team</a>
+   <a href="#contact">Contact</a>
+  </div>
+  <a href="#programs" class="nav-btn">Explore Programs ↗</a>
+  <button class="menu-btn" onclick="document.getElementById('navLinks').classList.toggle('show')" aria-label="Open menu">☰</button>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">WELCOME TO SKILL 4 NEPAL</div>
+   <h1>Learn Skills.<br>Build Your <span>Future.</span></h1>
+   <p>Discover your potential, develop practical skills and take the next step toward your dreams. Your journey to a brighter future starts here.</p>
+   <div class="hero-actions">
+    <a href="#programs" class="primary-btn">Explore Programs ↗</a>
+    <a href="#about" class="secondary-btn">Discover More</a>
    </div>
-   <a class="btn nav-cta" href="#packages">Get Started</a>
-  </nav>
+  </div>
+  <div class="hero-image">
+   <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1100&q=85" alt="Students learning together">
+   <div class="image-tag">Your future starts here<small>Learn • Practice • Grow</small></div>
+  </div>
  </div>
 </header>
 
-<main>
-<section class="hero" id="home">
- <div class="hero-orb"></div>
- <div class="container">
-  <div class="hero-content">
-   <div class="eyebrow">Your Future Starts Here · Nepal</div>
-   <h1>Your Next Skill<br>Could Change <span class="gradient">Your Future.</span></h1>
-   <p>Learn practical digital skills, build real-world experience and discover new opportunities with Skill 4 Nepal.</p>
-   <div class="hero-actions">
-    <a class="btn" href="#packages">Explore Packages →</a>
-    <a class="btn btn-outline" href="#courses">Explore Courses</a>
-   </div>
-   <div class="hero-note">✦ Learn at your pace &nbsp; ✦ Practical Skills &nbsp; ✦ Grow with Confidence</div>
-  </div>
- </div>
-</section>
-
-<section>
+<section class="section">
  <div class="container">
   <div class="section-head">
-   <div class="kicker">A Better Way To Learn</div>
-   <h2>Skills That Move You Forward</h2>
-   <p>More than lessons. A learning experience focused on practical growth.</p>
+   <div class="kicker">WHY CHOOSE US</div>
+   <h2>A Better Way to Learn and Grow</h2>
+   <p>Build useful skills with a learning experience designed to help you move forward.</p>
   </div>
   <div class="features">
-   <div class="feature"><div class="feature-icon">🎯</div><h3>Practical Learning</h3><p>Learn through activities and real-world projects.</p></div>
-   <div class="feature"><div class="feature-icon">♾️</div><h3>Learn At Your Pace</h3><p>Build your skills with a flexible learning journey.</p></div>
-   <div class="feature"><div class="feature-icon">🤝</div><h3>Friendly Support</h3><p>Get guidance as you move through your learning journey.</p></div>
-   <div class="feature"><div class="feature-icon">🏆</div><h3>Keep Growing</h3><p>Track your progress and celebrate every milestone.</p></div>
+   <div class="feature"><div class="feature-icon">✦</div><h3>Practical Learning</h3><p>Focus on useful knowledge and skills you can apply in real life.</p></div>
+   <div class="feature"><div class="feature-icon">◎</div><h3>Learn at Your Pace</h3><p>Make progress step by step and develop confidence along the way.</p></div>
+   <div class="feature"><div class="feature-icon">↗</div><h3>Career Growth</h3><p>Explore new opportunities and prepare yourself for the future.</p></div>
+   <div class="feature"><div class="feature-icon">♡</div><h3>Supportive Community</h3><p>Stay motivated as you learn, practice and grow with others.</p></div>
   </div>
  </div>
 </section>
 
-<section class="impact">
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Our Impact</div>
-   <h2>A Community Built For Growth</h2>
-   <p>Our learning community is just getting started.</p>
+<section class="section about" id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="People working and learning together">
   </div>
-  <div class="stats">
-   <div class="stat"><strong>01</strong><span>Learning Community</span></div>
-   <div class="stat"><strong>01</strong><span>Mission</span></div>
-   <div class="stat"><strong>∞</strong><span>Ways To Grow</span></div>
-   <div class="stat"><strong>24/7</strong><span>Learn At Your Pace</span></div>
-  </div>
- </div>
-</section>
-
-<section id="packages">
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Our Packages</div>
-   <h2>Choose Your Growth Plan</h2>
-   <p>Explore learning plans designed for different goals and experience levels.</p>
-  </div>
-  <div class="cards">
-   <div class="card"><div class="level">LEVEL 01</div><h3>Mini Package</h3><p>Your first step into digital skills.</p><ul><li>Starter course collection</li><li>Learning resources</li><li>Community updates</li></ul><a class="btn" href="#contact">Explore Package</a></div>
-   <div class="card"><div class="level">LEVEL 02</div><h3>Basic Package</h3><p>Build a strong foundation.</p><ul><li>Core skill courses</li><li>Practical lessons</li><li>Learning resources</li></ul><a class="btn" href="#contact">Explore Package</a></div>
-   <div class="card popular"><span class="tag">POPULAR</span><div class="level">LEVEL 03</div><h3>Standard Package</h3><p>Take your learning further.</p><ul><li>Expanded course collection</li><li>Project-based learning</li><li>Guidance and support</li></ul><a class="btn" href="#contact">Explore Package</a></div>
-   <div class="card"><div class="level">LEVEL 04</div><h3>Professional</h3><p>Develop professional skills.</p><ul><li>Advanced learning topics</li><li>Practical projects</li><li>Career resources</li></ul><a class="btn" href="#contact">Explore Package</a></div>
-   <div class="card"><div class="level">LEVEL 05</div><h3>Infinity Package</h3><p>Explore more opportunities.</p><ul><li>Extended course access</li><li>Advanced resources</li><li>Learning support</li></ul><a class="btn" href="#contact">Explore Package</a></div>
-   <div class="card"><div class="level">LEVEL 06</div><h3>Legacy Package</h3><p>A complete learning journey.</p><ul><li>Comprehensive learning</li><li>Practical skill development</li><li>Career growth resources</li></ul><a class="btn" href="#contact">Explore Package</a></div>
+  <div class="about-copy">
+   <div class="kicker">ABOUT SKILL 4 NEPAL</div>
+   <h2>Empowering People Through Skills and Knowledge</h2>
+   <p>SKILL 4 NEPAL is being built with one simple vision: to make learning meaningful, accessible and connected to real opportunities.</p>
+   <p>We believe that the right skills can open new doors. Our goal is to help learners discover what they can achieve and take confident steps toward their goals.</p>
+   <ul class="check-list">
+    <li>Focus on practical knowledge</li>
+    <li>Learning for personal and professional growth</li>
+    <li>A positive and supportive learning environment</li>
+   </ul>
+   <a href="#contact" class="primary-btn">Know More ↗</a>
   </div>
  </div>
 </section>
 
-<section class="advantage">
+<section class="section" id="programs">
  <div class="container">
   <div class="section-head">
-   <div class="kicker">The Skill 4 Nepal Advantage</div>
-   <h2>Why Choose Us?</h2>
-   <p>A learning environment designed to help you turn knowledge into practical ability.</p>
+   <div class="kicker">EXPLORE & LEARN</div>
+   <h2>Discover Your Learning Journey</h2>
+   <p>Explore the areas you want to grow in. More program details will be added soon.</p>
   </div>
-  <div class="features">
-   <div class="feature"><div class="feature-icon">📚</div><h3>Relevant Courses</h3><p>Explore skills that connect with today's digital world.</p></div>
-   <div class="feature"><div class="feature-icon">🧠</div><h3>Practice & Improve</h3><p>Build confidence through consistent practice.</p></div>
-   <div class="feature"><div class="feature-icon">💻</div><h3>Digital Learning</h3><p>Access learning resources from wherever you are.</p></div>
-   <div class="feature"><div class="feature-icon">🚀</div><h3>Future Focused</h3><p>Keep developing skills for tomorrow's opportunities.</p></div>
+  <div class="programs">
+   <article class="program">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Digital skills">
+    <div class="program-content"><div class="program-label">LEARN & CREATE</div><h3>Digital Skills</h3><p>Discover digital tools and develop skills for a changing world.</p><a href="#contact">Explore Program ↗</a></div>
+   </article>
+   <article class="program">
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" alt="Professional development">
+    <div class="program-content"><div class="program-label">GROW & DEVELOP</div><h3>Professional Skills</h3><p>Build communication, teamwork and other valuable workplace skills.</p><a href="#contact">Explore Program ↗</a></div>
+   </article>
+   <article class="program">
+    <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=85" alt="Online learning">
+    <div class="program-content"><div class="program-label">THINK & INNOVATE</div><h3>Creative Learning</h3><p>Explore ideas, develop creativity and turn your interests into skills.</p><a href="#contact">Explore Program ↗</a></div>
+   </article>
   </div>
  </div>
 </section>
 
-<section id="team">
+<section class="section path" id="learning">
  <div class="container">
   <div class="section-head">
-   <div class="kicker">Personal Guidance</div>
-   <h2>Meet Your Success Team</h2>
-   <p>Support and guidance can make every learning step easier.</p>
-  </div>
-  <div class="people">
-   <div class="person"><div class="avatar">S</div><h3>Success Manager</h3><p>Student Guidance</p></div>
-   <div class="person"><div class="avatar">M</div><h3>Learning Mentor</h3><p>Learning Support</p></div>
-   <div class="person"><div class="avatar">T</div><h3>Course Trainer</h3><p>Practical Learning</p></div>
-   <div class="person"><div class="avatar">C</div><h3>Career Guide</h3><p>Career Guidance</p></div>
-  </div>
- </div>
-</section>
-
-<section class="advantage">
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Leadership</div>
-   <h2>Meet Our Founders</h2>
-   <p>The people behind the Skill 4 Nepal vision.</p>
-  </div>
-  <div class="people" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:650px;margin:auto">
-   <div class="person"><div class="avatar">F1</div><h3>Founder</h3><p>Founder · Skill 4 Nepal</p></div>
-   <div class="person"><div class="avatar">F2</div><h3>Co-Founder</h3><p>Co-Founder · Skill 4 Nepal</p></div>
-  </div>
- </div>
-</section>
-
-<section>
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Learn From The Best</div>
-   <h2>Our Instructors</h2>
-   <p>Meet the experts who will help shape your learning journey.</p>
-  </div>
-  <div class="people">
-   <div class="person"><div class="avatar">AI</div><h3>AI & Technology</h3><p>Technology Instructor</p></div>
-   <div class="person"><div class="avatar">DG</div><h3>Digital Marketing</h3><p>Marketing Instructor</p></div>
-   <div class="person"><div class="avatar">WD</div><h3>Web Development</h3><p>Development Instructor</p></div>
-   <div class="person"><div class="avatar">GD</div><h3>Graphic Design</h3><p>Creative Instructor</p></div>
-  </div>
- </div>
-</section>
-
-<section class="advantage" id="toolkit">
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Career Toolkit</div>
-   <h2>Go Beyond The Classroom</h2>
-   <p>Explore tools and opportunities that help you put your skills into action.</p>
-  </div>
-  <div class="toolkit">
-   <div class="tool"><div class="symbol">💼</div><h3>Job Portal</h3><p>Explore job opportunities and take the next step in your career.</p><a href="#contact">Explore Jobs →</a></div>
-   <div class="tool"><div class="symbol">🌐</div><h3>Freelancing</h3><p>Discover the world of independent work and digital services.</p><a href="#contact">Explore Freelancing →</a></div>
-   <div class="tool"><div class="symbol">🎓</div><h3>Certificates</h3><p>Showcase your completed learning and achievements.</p><a href="#courses">Explore Courses →</a></div>
-  </div>
- </div>
-</section>
-
-<section id="courses">
- <div class="container">
-  <div class="section-head">
-   <div class="kicker">Your Learning Path</div>
-   <h2>From Learning To Opportunity</h2>
+   <div class="kicker">YOUR JOURNEY</div>
+   <h2>Small Steps. Big Possibilities.</h2>
+   <p>A simple learning journey to help you move from curiosity to confidence.</p>
   </div>
   <div class="steps">
-   <div class="step"><b>01</b><h3>Choose A Plan</h3><p class="muted">Find a learning path that suits your goals.</p></div>
-   <div class="step"><b>02</b><h3>Learn New Skills</h3><p class="muted">Build knowledge at your own pace.</p></div>
-   <div class="step"><b>03</b><h3>Practice & Grow</h3><p class="muted">Use your knowledge in practical activities.</p></div>
-   <div class="step"><b>04</b><h3>Explore Opportunities</h3><p class="muted">Take your next step with confidence.</p></div>
+   <div class="step"><div class="step-number">01</div><h3>Discover</h3><p>Find your interests and choose the skills you want to develop.</p></div>
+   <div class="step"><div class="step-number">02</div><h3>Learn</h3><p>Build your understanding through guided learning and practice.</p></div>
+   <div class="step"><div class="step-number">03</div><h3>Practice</h3><p>Apply what you learn and keep improving your abilities.</p></div>
+   <div class="step"><div class="step-number">04</div><h3>Grow</h3><p>Use your skills to explore new goals and opportunities.</p></div>
   </div>
  </div>
 </section>
 
-<section class="advantage">
+<section class="section" id="team">
  <div class="container">
   <div class="section-head">
-   <div class="kicker">Student Stories</div>
-   <h2>Words From Our Learners</h2>
-   <p>Every learning journey is unique. Your story could be next.</p>
+   <div class="kicker">THE PEOPLE BEHIND THE VISION</div>
+   <h2>Meet Our Team</h2>
+   <p>Our team profiles will be introduced here soon.</p>
   </div>
-  <div class="testimonials">
-   <div class="quote">“A great learning journey begins with curiosity and consistent effort.”<strong>Future Learner</strong><span class="muted">Skill 4 Nepal Community</span></div>
-   <div class="quote">“Practical skills can open doors to new possibilities.”<strong>Our Learning Community</strong><span class="muted">Skill 4 Nepal</span></div>
-   <div class="quote">“Keep learning, keep building and keep moving forward.”<strong>Digital Learner</strong><span class="muted">Skill 4 Nepal Community</span></div>
+  <div class="team-grid">
+   <div class="team-card"><div class="team-placeholder">✦</div><h3>Team Member</h3><p>Profile coming soon</p></div>
+   <div class="team-card"><div class="team-placeholder">✦</div><h3>Team Member</h3><p>Profile coming soon</p></div>
+   <div class="team-card"><div class="team-placeholder">✦</div><h3>Team Member</h3><p>Profile coming soon</p></div>
   </div>
  </div>
 </section>
 
-<section id="faq">
+<section class="cta" id="contact">
+ <div class="container">
+  <div class="cta-inner">
+   <h2>Ready to Build Your Future?</h2>
+   <p>Start exploring new skills and take your next step with SKILL 4 NEPAL.</p>
+   <a href="mailto:YOUR-EMAIL@example.com" class="primary-btn">Get in Touch ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="section">
  <div class="container">
   <div class="section-head">
-   <div class="kicker">Got Questions?</div>
+   <div class="kicker">GOT QUESTIONS?</div>
    <h2>Frequently Asked Questions</h2>
-   <p>Some quick answers to help you get started.</p>
+   <p>Some quick answers about SKILL 4 NEPAL.</p>
   </div>
-  <div class="faq">
-   <details><summary>What is Skill 4 Nepal?</summary><p>Skill 4 Nepal is a planned digital learning platform focused on practical skills and career development.</p></details>
-   <details><summary>Who can join?</summary><p>Our planned learning resources will be designed for beginners and learners who want to improve their skills.</p></details>
-   <details><summary>Can I learn at my own pace?</summary><p>Self-paced learning options may be offered depending on the course and package.</p></details>
-   <details><summary>How can I explore packages?</summary><p>Visit the Packages section and contact our team for details as plans become available.</p></details>
-   <details><summary>How can I contact Skill 4 Nepal?</summary><p>Use the contact section below. Official contact details will be added before launch.</p></details>
-  </div>
- </div>
-</section>
-
-<section id="contact">
- <div class="container">
-  <div class="cta">
-   <div class="kicker">Start Today</div>
-   <h2>Ready To Build Your Future?</h2>
-   <p>Take the first step towards learning new skills and exploring new opportunities.</p>
-   <a class="btn" href="mailto:hello@skill4nepal.com">Contact Our Team →</a>
+  <div class="faq-list">
+   <details><summary>What is SKILL 4 NEPAL?</summary><p>SKILL 4 NEPAL is a learning-focused platform being developed to help people discover and build useful skills.</p></details>
+   <details><summary>What kind of skills can I learn?</summary><p>Our learning areas and programs will be announced as they are finalized.</p></details>
+   <details><summary>How can I join a program?</summary><p>Contact us using the contact section to ask about upcoming learning opportunities.</p></details>
+   <details><summary>Will more programs be added?</summary><p>Yes. More information about programs and learning opportunities will be added as the platform develops.</p></details>
   </div>
  </div>
 </section>
-</main>
 
 <footer>
  <div class="container">
   <div class="footer-grid">
-   <div><a class="logo" href="#">SKILL <span>4</span> NEPAL</a><p style="margin-top:15px;max-width:330px">Learn skills. Build confidence. Explore opportunities. Your future starts with a step.</p></div>
-   <div><h3>Explore</h3><a href="#home">Home</a><a href="#packages">Packages</a><a href="#courses">Courses</a><a href="#team">Our Team</a></div>
-   <div><h3>Information</h3><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#home">Privacy Policy</a><a href="#home">Terms & Conditions</a></div>
+   <div><a class="logo" href="#">SKILL <span>4</span> NEPAL</a><p>Learn skills. Build confidence. Create your future. A learning journey starts with one step.</p></div>
+   <div><h4>Quick Links</h4><div class="footer-links"><a href="#home">Home</a><a href="#about">About Us</a><a href="#programs">Programs</a><a href="#learning">Learning Path</a></div></div>
+   <div><h4>Explore</h4><div class="footer-links"><a href="#team">Our Team</a><a href="#contact">Contact</a><a href="#contact">Get in Touch</a></div></div>
   </div>
-  <div class="copyright">© 2026 Skill 4 Nepal. All rights reserved.</div>
+  <div class="copyright">© <span id="year"></span> SKILL 4 NEPAL. All rights reserved.</div>
  </div>
 </footer>
 
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+document.querySelectorAll(".nav-links a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
 </body>
-                                                              </html>
-                                                              
+  </html>
+  
