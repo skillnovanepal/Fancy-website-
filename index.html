@@ -193,6 +193,339 @@
       .journey-step h3 { font-size: 12px; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
     }
+    
+/* COURSE PACKAGE PLANS */
+
+.plans-section {
+  background: #f5f0ff;
+  background-image: radial-gradient(#dfd1ff 1px, transparent 1px);
+  background-size: 22px 22px;
+  padding: 80px 20px;
+}
+
+.plans-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.plans-list {
+  display: grid;
+  gap: 28px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.plan-card {
+  --plan-color: #a66af0;
+  --plan-dark: #7135dc;
+  display: grid;
+  grid-template-columns: 30% 70%;
+  padding: 12px;
+  background: #fff;
+  border: 2px solid var(--plan-color);
+  border-radius: 30px;
+  box-shadow: 0 8px 25px #6936a01c;
+  overflow: hidden;
+}
+
+.plan-card.basic {
+  --plan-color: #36c99b;
+  --plan-dark: #16a77d;
+}
+
+.plan-card.standard {
+  --plan-color: #48b9e8;
+  --plan-dark: #218fc5;
+}
+
+.plan-card.premium {
+  --plan-color: #f1a34d;
+  --plan-dark: #d77a21;
+}
+
+.plan-book-area {
+  position: relative;
+  min-height: 330px;
+  border-radius: 23px;
+  background: linear-gradient(145deg, #c49aff, #873ce0 60%, #6428b5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.basic .plan-book-area {
+  background: linear-gradient(145deg, #75e5c1, #20b98d 60%, #078c70);
+}
+
+.standard .plan-book-area {
+  background: linear-gradient(145deg, #8cdbfa, #36a9dc 60%, #197cb8);
+}
+
+.premium .plan-book-area {
+  background: linear-gradient(145deg, #ffd18d, #f0a044 60%, #d57920);
+}
+
+.plan-book-area::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(125deg, transparent 0 35px, #ffffff12 36px 38px);
+}
+
+.plan-book {
+  position: relative;
+  z-index: 2;
+  width: 76%;
+  min-height: 180px;
+  padding: 20px 10px;
+  border: 3px solid #fff;
+  border-radius: 7px;
+  background: linear-gradient(145deg, #a76af2, #6e2bc4);
+  color: white;
+  box-shadow: 8px 12px 18px #32105b55;
+  transform: perspective(500px) rotateY(-8deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.basic .plan-book {
+  background: linear-gradient(145deg, #45d5a8, #078b6b);
+}
+
+.standard .plan-book {
+  background: linear-gradient(145deg, #58c5ed, #197db8);
+}
+
+.premium .plan-book {
+  background: linear-gradient(145deg, #ffc16e, #d77920);
+}
+
+.book-brand {
+  font-size: 8px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.plan-book strong {
+  font: 900 20px Outfit, sans-serif;
+  line-height: 1.15;
+}
+
+.book-symbol {
+  font-size: 38px;
+  margin-top: 15px;
+}
+
+.plan-number {
+  position: absolute;
+  bottom: -20px;
+  left: 12px;
+  font: 900 90px Outfit, sans-serif;
+  color: #ffffff18;
+}
+
+.plan-content {
+  padding: 14px 14px 12px 19px;
+  min-width: 0;
+}
+
+.plan-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.plan-name {
+  font: 900 27px Outfit, sans-serif;
+  color: #17132c;
+}
+
+.plan-price {
+  background: linear-gradient(120deg, var(--plan-color), var(--plan-dark));
+  color: white;
+  padding: 9px 17px;
+  border-radius: 35px;
+  font: 900 22px Outfit, sans-serif;
+  white-space: nowrap;
+}
+
+.plan-tag {
+  display: inline-block;
+  background: linear-gradient(100deg, var(--plan-color), var(--plan-dark));
+  color: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.plan-level {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #777184;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.plan-progress {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 17px;
+}
+
+.plan-progress span {
+  height: 8px;
+  flex: 1;
+  border-radius: 10px;
+  background: #eeeaf4;
+}
+
+.plan-progress span:first-child {
+  background: var(--plan-color);
+}
+
+.plan-benefits {
+  list-style: none;
+  border-top: 1px dashed #e8e3ed;
+  padding: 13px 0 0;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.plan-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #211b31;
+}
+
+.plan-benefits li::before {
+  content: "✓";
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--plan-color);
+}
+
+.plan-buy {
+  display: block;
+  text-align: center;
+  background: linear-gradient(110deg, var(--plan-color), var(--plan-dark));
+  color: white;
+  padding: 13px 12px;
+  border-radius: 35px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.plan-details {
+  display: block;
+  width: fit-content;
+  margin: 13px auto 0;
+  color: var(--plan-dark);
+  text-decoration: underline;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+@media(max-width:560px) {
+  .plan-card {
+    grid-template-columns: 31% 69%;
+    padding: 8px;
+    border-radius: 25px;
+  }
+
+  .plan-book-area {
+    min-height: 310px;
+    border-radius: 20px;
+  }
+
+  .plan-book {
+    width: 83%;
+    min-height: 145px;
+    padding: 12px 5px;
+  }
+
+  .plan-book strong {
+    font-size: 15px;
+  }
+
+  .book-brand {
+    font-size: 6px;
+    margin-bottom: 12px;
+  }
+
+  .book-symbol {
+    font-size: 29px;
+  }
+
+  .plan-number {
+    font-size: 65px;
+    left: 5px;
+  }
+
+  .plan-content {
+    padding: 9px 7px 8px 11px;
+  }
+
+  .plan-name {
+    font-size: 21px;
+  }
+
+  .plan-price {
+    font-size: 17px;
+    padding: 8px 11px;
+  }
+
+  .plan-tag {
+    font-size: 8px;
+    padding: 7px 9px;
+  }
+
+  .plan-level {
+    font-size: 10px;
+  }
+
+  .plan-benefits {
+    gap: 9px;
+  }
+
+  .plan-benefits li {
+    font-size: 10px;
+    gap: 6px;
+  }
+
+  .plan-benefits li::before {
+    width: 21px;
+    height: 21px;
+  }
+
+  .plan-buy {
+    font-size: 12px;
+    padding: 12px 5px;
+  }
+
+  .plan-details {
+    font-size: 11px;
+  }
+  }
+    
   </style>
 </head>
 <body>
@@ -304,6 +637,160 @@
       </div>
     </section>
 
+<section class="plans-section" id="plans">
+  <div class="container">
+
+    <div class="plans-heading">
+      <span class="section-label">✦ COURSE PACKAGES</span>
+      <h2 class="section-title">Choose Your Learning Plan</h2>
+      <p class="section-desc">Find the right package for your learning journey.</p>
+    </div>
+
+    <div class="plans-list">
+
+      <!-- MINI PLAN -->
+      <article class="plan-card">
+        <div class="plan-book-area">
+          <div class="plan-book">
+            <span class="book-brand">SKILL 4 NEPAL</span>
+            <strong>MINI<br>PACKAGE</strong>
+            <span class="book-symbol">📚</span>
+          </div>
+          <span class="plan-number">01</span>
+        </div>
+
+        <div class="plan-content">
+          <div class="plan-top">
+            <h3 class="plan-name">MINI</h3>
+            <span class="plan-price">Rs. 799</span>
+          </div>
+          <span class="plan-tag">✦ LAUNCH PAD</span>
+
+          <div class="plan-level">
+            <span>Level 1</span>
+            <span>Starter Plan</span>
+          </div>
+          <div class="plan-progress">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+
+          <ul class="plan-benefits">
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+          </ul>
+
+          <a href="#contact" class="plan-buy">BUY NOW →</a>
+          <a href="#contact" class="plan-details">View Details</a>
+        </div>
+      </article>
+
+      <!-- BASIC PLAN -->
+      <article class="plan-card basic">
+        <div class="plan-book-area">
+          <div class="plan-book">
+            <span class="book-brand">SKILL 4 NEPAL</span>
+            <strong>BASIC<br>PACKAGE</strong>
+            <span class="book-symbol">📘</span>
+          </div>
+          <span class="plan-number">02</span>
+        </div>
+        <div class="plan-content">
+          <div class="plan-top">
+            <h3 class="plan-name">BASIC</h3>
+            <span class="plan-price">Rs. 0</span>
+          </div>
+          <span class="plan-tag">✦ BASIC PLAN</span>
+          <div class="plan-level">
+            <span>Level 2</span><span>Coming Soon</span>
+          </div>
+          <div class="plan-progress">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <ul class="plan-benefits">
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+          </ul>
+          <a href="#contact" class="plan-buy">BUY NOW →</a>
+          <a href="#contact" class="plan-details">View Details</a>
+        </div>
+      </article>
+
+      <!-- STANDARD PLAN -->
+      <article class="plan-card standard">
+        <div class="plan-book-area">
+          <div class="plan-book">
+            <span class="book-brand">SKILL 4 NEPAL</span>
+            <strong>STANDARD<br>PACKAGE</strong>
+            <span class="book-symbol">📗</span>
+          </div>
+          <span class="plan-number">03</span>
+        </div>
+        <div class="plan-content">
+          <div class="plan-top">
+            <h3 class="plan-name">STANDARD</h3>
+            <span class="plan-price">Rs. 0</span>
+          </div>
+          <span class="plan-tag">✦ SKILL BUILDER</span>
+          <div class="plan-level">
+            <span>Level 3</span><span>Coming Soon</span>
+          </div>
+          <div class="plan-progress">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <ul class="plan-benefits">
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+          </ul>
+          <a href="#contact" class="plan-buy">BUY NOW →</a>
+          <a href="#contact" class="plan-details">View Details</a>
+        </div>
+      </article>
+
+      <!-- PREMIUM PLAN -->
+      <article class="plan-card premium">
+        <div class="plan-book-area">
+          <div class="plan-book">
+            <span class="book-brand">SKILL 4 NEPAL</span>
+            <strong>PREMIUM<br>PACKAGE</strong>
+            <span class="book-symbol">📙</span>
+          </div>
+          <span class="plan-number">04</span>
+        </div>
+        <div class="plan-content">
+          <div class="plan-top">
+            <h3 class="plan-name">PREMIUM</h3>
+            <span class="plan-price">Rs. 0</span>
+          </div>
+          <span class="plan-tag">✦ PREMIUM PLAN</span>
+          <div class="plan-level">
+            <span>Level 4</span><span>Coming Soon</span>
+          </div>
+          <div class="plan-progress">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <ul class="plan-benefits">
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+            <li>Course details coming soon</li>
+          </ul>
+          <a href="#contact" class="plan-buy">BUY NOW →</a>
+          <a href="#contact" class="plan-details">View Details</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+    
     <section id="journey">
       <div class="container">
         <div class="journey-panel">
@@ -400,6 +887,7 @@
             <a href="#home">Home</a>
             <a href="#about">About Us</a>
             <a href="#courses">Courses</a>
+            <a href="#plans">Plans</a>
             <a href="#stories">Our Community</a>
           </div>
         </div>
